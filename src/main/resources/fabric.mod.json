@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "skytab",
+	"version": "${version}",
+	"name": "SkyTab",
+	"description": "A cleaner, fully customisable tab list for FakePixel Skyblock. Only changes how the tab is drawn - the player list data other mods read is never touched.",
+	"authors": ["SkyTab"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.skytab.client.SkyTabMod"]
+	},
+	"mixins": ["skytab.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
